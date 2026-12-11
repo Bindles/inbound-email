@@ -1,0 +1,16 @@
+[package]
+name = "axum-inbox"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "A small axum app that accepts inbound email."
+publish = false
+
+[dependencies]
+axum = "0.8"
+inbound-email = { path = "../../crates/inbound-email", version = "0.1.0", features = ["postmark"] }
+inbound-email-axum = { path = "../../crates/inbound-email-axum", version = "0.1.0" }
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread"] }

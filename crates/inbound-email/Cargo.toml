@@ -1,0 +1,37 @@
+[package]
+name = "inbound-email"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Inbound email for Rust, shaped like Rails Action Mailbox: verify a provider webhook, parse MIME, route by recipient, keep the raw mail."
+keywords = ["email", "inbound", "action-mailbox", "mime", "webhook"]
+categories = ["email", "web-programming"]
+
+[dependencies]
+async-trait = "0.1"
+base64 = "0.22"
+bytes = "1"
+futures = "0.3"
+hmac = "0.12"
+http = "1"
+lru = "0.12"
+mail-parser = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+subtle = "2"
+thiserror = "2"
+time = { version = "0.3", features = ["formatting", "parsing"] }
+tokio = { version = "1", features = ["rt"] }
+
+[features]
+default = []
+mailgun = []
+postmark = []
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread"] }

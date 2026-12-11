@@ -1,0 +1,6 @@
+From: ann@example.com
+To: bob@example.com
+Subject: No id header
+Content-Type: text/plain; charset=utf-8
+
+The bytes still give it an id.

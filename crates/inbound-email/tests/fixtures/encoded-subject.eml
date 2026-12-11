@@ -1,0 +1,7 @@
+From: ann@example.com
+To: bob@example.com
+Subject: =?UTF-8?Q?Hello,_w=C3=B6rld!?=
+Message-ID: <encoded-1@example.com>
+Content-Type: text/plain; charset=utf-8
+
+Body.

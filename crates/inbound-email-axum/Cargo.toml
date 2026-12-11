@@ -1,0 +1,22 @@
+[package]
+name = "inbound-email-axum"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "axum webhook router for inbound-email: POST /inbound/{provider}."
+keywords = ["email", "inbound", "axum", "webhook"]
+categories = ["email", "web-programming"]
+
+[dependencies]
+axum = "0.8"
+inbound-email = { path = "../inbound-email", version = "0.1.0" }
+tokio = { version = "1", features = ["rt"] }
+
+[dev-dependencies]
+http-body-util = "0.1"
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread"] }
+tower = { version = "0.5", features = ["util"] }

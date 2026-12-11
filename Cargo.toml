@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/inbound-email",
+    "crates/inbound-email-axum",
+    "examples/axum-inbox",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+repository = "https://github.com/Bindles/inbound-email"
