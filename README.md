@@ -1,7 +1,6 @@
 # inbound-email
 
 [![CI](https://github.com/Bindles/inbound-email/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Bindles/inbound-email/actions/workflows/ci.yml)
-[![crates.io](https://img.shields.io/crates/v/inbound-email.svg)](https://crates.io/crates/inbound-email)
 
 Inbound email for Rust, shaped like Rails' [Action Mailbox](https://guides.rubyonrails.org/action_mailbox_basics.html).
 

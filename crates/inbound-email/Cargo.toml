@@ -6,6 +6,7 @@ rust-version.workspace = true
 license.workspace = true
 authors.workspace = true
 repository.workspace = true
+homepage.workspace = true
 description = "Inbound email for Rust, shaped like Rails Action Mailbox: verify a provider webhook, parse MIME, route by recipient, keep the raw mail."
 keywords = ["email", "inbound", "action-mailbox", "mime", "webhook"]
 categories = ["email", "web-programming"]

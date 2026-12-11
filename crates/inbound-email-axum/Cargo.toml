@@ -6,6 +6,7 @@ rust-version.workspace = true
 license.workspace = true
 authors.workspace = true
 repository.workspace = true
+homepage.workspace = true
 description = "axum webhook router for inbound-email: POST /inbound/{provider}."
 keywords = ["email", "inbound", "axum", "webhook"]
 categories = ["email", "web-programming"]
