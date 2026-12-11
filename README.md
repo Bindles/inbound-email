@@ -1,6 +1,13 @@
 # inbound-email
 
+[![CI](https://github.com/Bindles/inbound-email/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Bindles/inbound-email/actions/workflows/ci.yml)
+[![crates.io](https://img.shields.io/crates/v/inbound-email.svg)](https://crates.io/crates/inbound-email)
+
 Inbound email for Rust, shaped like Rails' [Action Mailbox](https://guides.rubyonrails.org/action_mailbox_basics.html).
+
+[Website](https://bindles-rust-ports-qr8ppo.freebuff.site/inbound-email) ·
+[Source](https://github.com/Bindles/inbound-email) ·
+[Blog: from webhook to inbox](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox)
 
 A provider webhook arrives, the crate verifies it, parses the MIME message,
 keeps the raw bytes, routes the mail by recipient to a handler, and rejects
