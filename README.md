@@ -21,6 +21,10 @@ duplicates.
 
 ## Quick start
 
+Providers are behind features; the default set is empty. Enable the one you
+use (`postmark` or `mailgun`) in `Cargo.toml`. The axum crate does not enable
+them for you.
+
 ```rust
 use std::future::Future;
 use std::pin::Pin;
@@ -123,8 +127,8 @@ app.mount(inbound_email_axum::router(inbound));
 ## Status
 
 0.1.0. Core parser, router, memory and disk storage, Postmark, Mailgun, the
-axum router and a runnable demo. 54 tests, format and clippy clean. MSRV 1.89,
-edition 2021, MIT.
+axum router and a runnable demo. 54 tests with `--all-features`, format and
+clippy clean. MSRV 1.89, edition 2021, MIT.
 
 Not in 0.1.0 yet: SendGrid, the laravel-rust service provider, an S3 store, and
 an SMTP listener.
