@@ -14,6 +14,9 @@ Part of [#rustports](https://github.com/Bindles/bindles#rust-ports).
 **Status:** 0.1.0. 54 tests with `--all-features`. Format and clippy clean.
 MSRV 1.89, edition 2021, MIT.
 
+**Not on crates.io yet.** Until the first publish, depend on the git
+repositories. The snippets below use git dependencies.
+
 - [Why](#why)
 - [Features](#features)
 - [Install](#install)
@@ -73,8 +76,8 @@ scoring, forwarding. See [Limits and roadmap](#limits-and-roadmap).
 
 ```toml
 [dependencies]
-inbound-email = { version = "0.1", features = ["postmark"] }  # or "mailgun", or both
-inbound-email-axum = "0.1"
+inbound-email = { git = "https://github.com/Bindles/inbound-email", features = ["postmark"] }  # or "mailgun", or both
+inbound-email-axum = { git = "https://github.com/Bindles/inbound-email" }
 axum = "0.8"
 futures = "0.3"
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

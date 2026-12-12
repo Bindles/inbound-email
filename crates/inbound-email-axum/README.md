@@ -1,6 +1,6 @@
 # inbound-email-axum
 
-The webhook router for [`inbound-email`](https://crates.io/crates/inbound-email),
+The webhook router for [`inbound-email`](https://github.com/Bindles/inbound-email),
 on axum 0.8.
 
 Two routes: a health check and one webhook path per provider. The handler
@@ -23,11 +23,13 @@ Part of [#rustports](https://github.com/Bindles/bindles#rust-ports).
 
 ```toml
 [dependencies]
-inbound-email = { version = "0.1", features = ["postmark"] }
-inbound-email-axum = "0.1"
+inbound-email = { git = "https://github.com/Bindles/inbound-email", features = ["postmark"] }
+inbound-email-axum = { git = "https://github.com/Bindles/inbound-email" }
 axum = "0.8"
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 ```
+
+Not on crates.io yet. Use the git dependencies above.
 
 The provider features live on `inbound-email`. This crate does not enable them.
 A missing feature means the provider is not registered and the route is `404`.
