@@ -8,6 +8,8 @@ Inbound email for Rust, shaped like Rails' [Action Mailbox](https://guides.rubyo
 [Source](https://github.com/Bindles/inbound-email) ·
 [Blog: from webhook to inbox](https://bindles-rust-ports-qr8ppo.freebuff.site/blog/webhook-to-inbox)
 
+Part of [#rustports](https://github.com/Bindles/bindles#rust-ports-rustports).
+
 A provider webhook arrives, the crate verifies it, parses the MIME message,
 keeps the raw bytes, routes the mail by recipient to a handler, and rejects
 duplicates.
