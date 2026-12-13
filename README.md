@@ -83,6 +83,11 @@ futures = "0.3"
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 ```
 
+> **When the crate is published.** On crates.io the same dependency takes a version:
+> `inbound-email = "0.1.0"` instead of `git = "..."`. The exact
+> lines to change are in the
+> [release checklist](https://github.com/Bindles/bindles/blob/main/RELEASE.md).
+
 Providers are feature-gated. The default feature set is empty, and the axum
 crate does not turn providers on for you. If you forget the feature, the
 provider route answers `404`; it never accepts unverified mail.

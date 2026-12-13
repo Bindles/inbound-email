@@ -4,6 +4,7 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
+license-file = "../../LICENSE"
 authors.workspace = true
 repository.workspace = true
 homepage.workspace = true
@@ -32,6 +33,11 @@ tokio = { version = "1", features = ["rt"] }
 default = []
 mailgun = []
 postmark = []
+
+# docs.rs builds the default feature set only. Turn the providers on so their
+# types appear in the docs.
+[package.metadata.docs.rs]
+all-features = true
 
 [dev-dependencies]
 tempfile = "3"

@@ -24,9 +24,14 @@ Part of [#rustports](https://github.com/Bindles/bindles#rust-ports).
 
 ```toml
 [dependencies]
-inbound-email = { version = "0.1", features = ["postmark"] }
+inbound-email = { git = "https://github.com/Bindles/inbound-email", features = ["postmark"] }
 futures = "0.3"
 ```
+
+> **When the crate is published.** On crates.io the same dependency takes a
+> version: `inbound-email = "0.1.0"` instead of `git = "..."`. The exact lines
+> to change are in the
+> [release checklist](https://github.com/Bindles/bindles/blob/main/RELEASE.md).
 
 Features:
 
